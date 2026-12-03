@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>郭翊飛 Ryan Kuo | Senior ICT & Cybersecurity Solution Director</title>
+  <style>
+    :root {
+      --primary: #0f172a;
+      --accent: #0284c7;
+      --accent-light: #e0f2fe;
+      --text: #334155;
+      --muted: #64748b;
+      --bg: #f1f5f9;
+      --card: #ffffff;
+      --border: #e2e8f0;
+    }
+    * { box-sizing: border-box; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "PingFang TC", "Microsoft JhengHei", "Noto Sans TC", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.75;
+      margin: 0;
+      padding: 32px 16px;
+      -webkit-font-smoothing: antialiased;
+    }
+    .toolbar {
+      max-width: 920px;
+      margin: 0 auto 16px auto;
+      display: flex;
+      justify-content: flex-end;
+    }
+    .btn-print {
+      background: var(--accent);
+      color: #fff;
+      border: none;
+      padding: 10px 20px;
+      border-radius: 8px;
+      font-size: 14px;
+      font-weight: 600;
+      cursor: pointer;
+      box-shadow: 0 4px 12px rgba(2, 132, 199, 0.25);
+      transition: all 0.2s;
+    }
+    .btn-print:hover { background: #0369a1; transform: translateY(-1px); }
+    .container {
+      max-width: 920px;
+      margin: 0 auto;
+      background: var(--card);
+      border-radius: 14px;
+      box-shadow: 0 10px 30px rgba(15, 23, 42, 0.08);
+      overflow: hidden;
+    }
+    .hero {
+      background: linear-gradient(135deg, #0f172a 0%, #1e293b 60%, #0c4a6e 100%);
+      color: #fff;
+      padding: 44px 52px;
+    }
+    .hero h1 {
+      margin: 0 0 8px 0;
+      font-size: 32px;
+      letter-spacing: 0.5px;
+      font-weight: 700;
+    }
+    .hero .subtitle {
+      font-size: 16px;
+      color: #38bdf8;
+      font-weight: 600;
+      margin-bottom: 20px;
+    }
+    .hero ul {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+    .hero li {
+      background: rgba(255, 255, 255, 0.1);
+      border: 1px solid rgba(255, 255, 255, 0.18);
+      padding: 6px 14px;
+      border-radius: 20px;
+      font-size: 13.5px;
+      color: #f8fafc;
+    }
+    .hero a { color: #7dd3fc; text-decoration: none; }
+    .hero strong { color: #bae6fd; }
+    .content { padding: 40px 52px 52px 52px; }
+    hr { display: none; }
+    h2 {
+      font-size: 20px;
+      color: var(--primary);
+      border-left: 5px solid var(--accent);
+      padding-left: 14px;
+      margin: 36px 0 18px 0;
+      background: linear-gradient(90deg, #f8fafc 0%, transparent 100%);
+      padding-top: 6px;
+      padding-bottom: 6px;
+    }
+    h2:first-child { margin-top: 0; }
+    h3 {
+      font-size: 16.5px;
+      color: #0f172a;
+      margin: 22px 0 8px 0;
+      padding-bottom: 4px;
+      border-bottom: 1px solid var(--border);
+    }
+    p { margin: 10px 0; font-size: 15px; }
+    ul { padding-left: 20px; margin: 8px 0 16px 0; }
+    li { margin-bottom: 7px; font-size: 14.8px; }
+    li strong { color: #0c4a6e; }
+    em { color: var(--muted); font-style: normal; font-size: 13.5px; }
+    @media (max-width: 680px) {
+      .hero, .content { padding: 28px 22px; }
+      .hero h1 { font-size: 26px; }
+    }
+    @media print {
+      body { background: #fff; padding: 0; }
+      .toolbar { display: none; }
+      .container { box-shadow: none; border-radius: 0; max-width: 100%; }
+      .hero { -webkit-print-color-adjust: exact; print-color-adjust: exact; padding: 28px 36px; }
+      .content { padding: 24px 36px; }
+      h2 { page-break-after: avoid; }
+      h3, li { page-break-inside: avoid; }
+    }
+  </style>
+</head>
+<body>
+  <div class="toolbar">
+    <button class="btn-print" onclick="window.print()">列印 / 另存為 PDF 履歷</button>
+  </div>
+  <div class="container">
+    <header id="hero" class="hero"></header>
+    <main id="content" class="content"></main>
+  </div>
+  <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+  <script>
+    const rawMd = `# 郭翊飛 (Ryan Kuo)
+
+**Senior ICT & Cybersecurity Solution Director | AI Automation & Cloud-Native Architect**
+
+* **Email:** f2020kuo@gmail.com
+* **Phone:** 0910-200-241
+* **Location:** 桃園市龜山區 (Taoyuan / Taipei, Taiwan)
+* **【entity-GitHub¦canonical_name=GitHub】:** [https://github.com/panpascal](https://github.com/panpascal)
+* **Target Roles:** Product Manager / Director, Solution Consultant, Cybersecurity & AI Architect
+
+---
+
+## [01] 核心摘要 // EXECUTIVE SUMMARY
+
+擁有超過 25 年 ICT 系統整合、電信網路骨幹、企業資訊安全架構與大型專案管理經驗的技術高階主管與解決方案顧問。擅長將傳統大型基礎建設（5G 專網、GPON 光纖、Zero Trust 零信任安全）與前沿 **生成式 AI（地端 LLM、RAG 知識庫、Dify AI 應用平台、n8n 工作流自動化）** 及 **跨平台容器化雲原生技術** 深度結合，協助企業實現安全、高效率且具成本效益的數位轉型。
+
+近期專注於建置**可遠端維運的地端 AI 實驗室**：以 K3s 輕量 Kubernetes + Docker Server / Agent 混合架構為底層，搭配 Portainer 集中納管、NetBird 組網、Cloudflare Tunnel 安全穿透、MeshCentral / Guacamole 遠端維運，並以 Dify 打造企業級 AI 應用，實現從開發、部署到維運的一站式地端平台。
+
+---
+
+## [02] 核心技能與技術棧 // CORE SKILLS & TECH STACK
+
+### 1. 零信任與企業網路安全 (Zero Trust & Cybersecurity)
+
+* **網路安全架構：** 精通 Array Networks 全系列產品線（ZTAG 零信任存取、AG SSL VPN、ASF WAF、APV 負載平衡、AVX 網路超融合），以及 Fortinet FortiGate UTM/NGFW 企業級防火牆規劃與部署。
+* **身分驗證與存取控制 (IAM)：** 具備 Active Directory、FreeRADIUS、Authentik IdP (SAML / OIDC) 與多因子驗證（TOTP MFA）整合實戰，熟練運用 Cloudflare Tunnel 建置安全內網穿透架構。
+* **安全遠端存取與組網：** 熟練運用 **NetBird** 建置 WireGuard 基礎的零信任 Overlay 網路，實現跨站點、跨雲地端節點安全互連；搭配 **Cloudflare Tunnel** 實現無需開 Port 的安全對外服務。
+
+### 2. 跨平台容器化與基礎架構運維 (Cloud-Native, Containers & OS)
+
+* **Kubernetes 輕量編排：** 熟練部署與維運 **K3s** 輕量級 Kubernetes，適用於地端 Lab、邊緣節點與資源受限環境，實現容器化應用的高可用與自動擴展。
+* **Docker 混合架構：** 熟練建置 **Docker Server / Agent 架構**，實現跨主機容器集中管理、遠端部署與資源調度，搭配 Portainer 提升維運效率。
+* **跨平台容器編排與 Lab 建置：** 熟練操作 **Docker、OrbStack (macOS)、Rancher Desktop (Windows WSL2 / Kubernetes / containerd)**，並透過 **Portainer** 集中納管跨節點容器叢集，大幅加速企業概念驗證（POC）環境部署。
+* **系統管理與自動化腳本：** 精通 Linux (Ubuntu / CentOS)、macOS 與 Windows (WSL2) 跨平台系統維運；擅長撰寫 **Bash / Zsh Shell Scripting** 與 CLI 命令行故障排除、定時排程（Cron Job）與資源監控。
+* **版本控制與技術文件：** 熟練運用 Git 與 【entity-GitHub¦canonical_name=GitHub】 進行專案版本控管，並撰寫標準化 Markdown 架構文件與作業程序（SOP）。
+
+### 3. 生成式 AI 與企業工作流自動化 (Generative AI & Automation)
+
+* **地端大語言模型與 RAG 架構：** 熟練運用 **Ollama、LM Studio、AnythingLLM (aLLM)** 進行開源模型（OpenLLM）地端部署與參數調優；具備完整 **RAG（檢索增強生成）** 設計能力（LangChain / LlamaIndex、Chunking、Embedding），有效解決模型幻覺並確保企業資料隱私。
+* **AI 應用平台：** 熟練部署與客製化 **Dify** 開源 LLM 應用開發平台，快速建置企業級 AI Agent、知識庫問答、Workflow 與 API 服務，降低 AI 應用開發門檻。
+* **AI 自動化管線 (AI Workflow)：** 精通以 **n8n** 打造低代碼/無代碼自動化 Pipeline，串接內部資料庫、地端 LLM 與外部 API（Slack、Email、CRM）。
+* **Python 全能開發與 AI 輔助工程：** 熟練運用 Python（FastAPI / Flask 輕量 API 封裝、Pandas / NumPy 數據清理、BeautifulSoup / Selenium 自動化採集、OpenPyXL / pdfplumber 報表解析），並深度結合 【entity-GitHub¦canonical_name=GitHub】 Copilot 與 Codex 提升開發效率。
+
+### 4. 遠端維運與地端平台建置 (Remote Operations & On-Prem Platform)
+
+* **遠端設備管理：** 熟練部署 **MeshCentral** 實現跨平台裝置遠端桌面、檔案管理與集中監控，適用於多節點 Lab 與企業端點維運。
+* **安全遠端桌面閘道：** 熟練部署 **Apache Guacamole** 無客戶端遠端桌面閘道，透過瀏覽器即可安全存取 RDP / SSH / VNC，結合零信任架構強化遠端存取安全。
+* **終端機與遠端連線工具：** 熟練運用 **NetTerm** 等終端機工具進行 SSH / Telnet 遠端管理，搭配 NetBird 組網實現穩定、低延遲的跨網段維運。
+* **地端 AI 產品實作：** 自行建置 **ScreenTinker 本地端**版本，整合地端 LLM、容器化部署與遠端維運架構，驗證 AI 應用從開發到落地的完整流程。
+
+### 5. 電信骨幹、5G 專網與智慧物聯網 (ICT, Private 5G & AIoT)
+
+* **關鍵基礎設施：** Private 5G（企業毫米波專網）、GPON / POL（被動式光纖區域網路）、CDN、IDC 機房建置（電力、空調、接地與網路骨幹）、VMware / Hyper-V 虛擬化平台。
+
+---
+
+## [03] 精選專案實績 // KEY PROJECTS & ACHIEVEMENTS
+
+* **地端 AI 實驗室：K3s + Docker + Dify 一站式平台**
+  * 以 **K3s** 為核心編排，搭配 **Docker Server / Agent** 混合架構與 **Portainer** 集中納管，建置可快速複製的地端 AI 實驗環境。
+  * 部署 **Dify** 作為企業級 AI 應用平台，串接 Ollama 地端模型與 RAG 知識庫，實現 AI Agent、Workflow 與 API 服務快速交付。
+  * 結合 **NetBird + Cloudflare Tunnel** 建置零信任遠端存取，確保地端服務安全對外且無需開 Port。
+* **可遠端維運的地端平台：MeshCentral + Guacamole + NetTerm**
+  * 部署 **MeshCentral** 集中管理多節點裝置，實現遠端桌面、監控與維運自動化。
+  * 部署 **Apache Guacamole** 作為瀏覽器端遠端桌面閘道，整合 RDP / SSH / VNC，簡化跨平台遠端維運流程。
+  * 運用 **NetTerm** 搭配 NetBird 組網，實現跨站點穩定 SSH 維運，大幅降低現場維護成本。
+* **ScreenTinker 本地端建置**
+  * 自行建置 **ScreenTinker 本地端**版本，驗證 AI 應用在地端容器化環境的部署、調校與維運流程，作為企業地端 AI 落地的 POC 參考架構。
+* **跨平台零信任與多因子身分驗證 POC 自動化架構**
+  * 運用 Linux / macOS / WSL2 CLI 與 Shell Script 進行自動化環境部署，結合 **Docker、OrbStack 與 Rancher Desktop** 跨平台容器化技術，並透過 **Portainer** 集中納管多節點實驗室。
+  * 成功整合 **Array ZTAG 零信任網關、Authentik IdP、FreeRADIUS 與 TOTP MFA**，並產出可重複使用的 CLI 部署腳本與技術 SOP，大幅縮短企業客戶 POC 驗證與交付週期。
+* **企業級地端 RAG 智能問答系統與工作流自動化**
+  * 於 Ubuntu 伺服器環境部署 Ollama 地端開源模型，透過 n8n 串接企業內部知識庫與資料庫建置 RAG 問答系統，兼顧機敏資料零外洩與高精度檢索，將外部商用 API 呼叫成本**大幅降低 80%**。
+  * 利用 Python 結合 AI 輔助開發工具進行快速原型開發（Rapid Prototyping），將跨部門數據彙整與報表生成流程自動化，開發與人工研究時間**精準縮短 50%**。
+* **大型國家級與指標企業 ICT / 5G 專網建設（明泰科技任內主導）**
+  * **高雄亞灣 5G 專網 AIoT 智慧碼頭：** 規劃建置全球首座 5G 智慧遊艇碼頭營運管理系統。
+  * **大亞電線電纜 5G mmWave 智慧工廠：** 主導 5G 專頻專網彈性生產整廠解決方案，實現高異質性工業機台設備整合與自動化。
+  * **軌道交通與大型顯示系統：** 負責台北捷運大型 LED 電視牆規劃建置、桃園大眾捷運機廠 IP 智慧監控系統。
+
+---
+
+## [04] 工作經歷 // PROFESSIONAL EXPERIENCE
+
+### **DataSitter** | PreSales Consultant（資深售前技術顧問）
+
+* **核心職責與技術領域：**
+  * 主導企業級網路安全與零信任解決方案規劃，涵蓋 **Array Networks 全系列（ZTAG / AG / ASF / APV / AVX、SSL VPN、WAF、Load Balance）** 與網路超融合基礎架構（Network HCI）。
+  * 負責 Canonical Ubuntu 企業環境架構設計與 **n8n 自動化工作流** 導入，協助客戶建置高安全性與自動化的 IT/AI 基礎設施。
+  * 近期延伸至 **K3s、Docker Server / Agent、Portainer、Dify、NetBird、MeshCentral、Guacamole、Cloudflare Tunnel** 等地端 AI 與遠端維運架構，協助客戶打造可落地、可維運的地端 AI 平台。
+
+### **明泰科技【佳世達集團】 (Alpha Networks / Qisda Group)** | ICT Solution Director / Department Manager
+
+*2018/07 ~ 2025/07*
+
+* **核心職責與技術領域：**
+  * 統籌 ICT / AIoT、企業 5G 專網、POL (GPON) 全光網路、CCTV 智慧安防與大型多媒體系統解決方案。
+  * 管理虛擬化系統（VMware、Windows Hyper-V、MS SQL、CentOS）與網路資安架構（Cisco、Fortinet、Wireless、Nokia POL 光纖骨幹）。
+  * **代表實績：** 高雄亞灣 5G 智慧碼頭、大亞電纜 5G 毫米波智慧工廠、台北捷運大型電視牆、桃園捷運機廠監控系統。
+
+### **億鴻系統科技** | ICT / IoT Solution & Project Manager
+
+*2015/06 ~ 2018/06*
+
+* **管理規模：** 帶領約 10 人技術與專案團隊。
+* **核心職責與代表專案：**
+  * 負責智慧大樓/社區、環控系統、資訊安全、虛擬化、數位多媒體、室內定位與影像辨識系統整合。
+  * **指標客戶與專案：** Google 枋山海纜機房（網路、電力、接地、空調與機房設備建置）、台北捷運 Hytera 軌道數位無線電通訊系統、格上租車 Smart 共享汽車平台、遠傳電信 OSP 固網光纖維護與優化工程、桃園國際機場、台灣高鐵。
+
+### **遠傳電信 / 數聯資安 (FET / ISSDU)** | ICT & Security Solution Consultant / Manager
+
+*2010/05 ~ 2015/06*
+
+* **核心職責與代表專案：**
+  * 負責大型政府機關與企業之資訊安全、網路虛擬化架構規劃與技術支援。
+  * **服務客戶：** 司法院、法務部、財政部支付處、標檢局、台灣港務公司、新北市政府、新竹縣政府、客委會、KPMG 安侯建業、世界先進、全球人壽、聯合報系、遠雄集團、大江生醫等。
+
+### **懇懋科技** | Product / PreSales Security Manager
+
+*2007 ~ 2010*
+
+* **管理規模：** 帶領 5 人售前與產品技術團隊。
+* **核心職責：** 負責政府與企業端 **Fortinet UTM** 資訊安全解決方案推廣、技術支援與專案規劃（涵蓋電信三雄、法務部調查局、海巡署、司法院、考試院、監察院等）。
+
+### **岱凱通訊 (Datacraft / Dimension Data, NTT Group)** | Account Manager
+
+*2000 ~ 2006*
+
+* **核心職責：** 負責大型電信與企業網路、資安與通訊整合解決方案銷售與客戶關係管理。
+
+### **三光群環科技【聯強國際集團】** | Sales Department Manager / Telecom Manager
+
+*1995 ~ 2000*
+
+* **管理規模：** 帶領 5 人業務與技術團隊，負責 PBX 電話交換機、企業網路與無線網路系統建置（服務電信三雄與中央政府五院級單位）。
+
+### **惠普科技 (HP)** | Systems Engineer
+
+* **核心職責：** 負責 Novell NetWare 與 Windows 企業伺服器系統建置與技術支援。
+
+---
+
+## [05] 學歷資格 // ACADEMIC QUALIFICATIONS
+
+* **國立臺灣科技大學 (NTUST)** | 資訊管理學系 高階主管管理碩士班 (EMBA) *(2022/09 ~ 2024/05)*
+* **國立臺灣科技大學（原國立臺灣工業技術學院, NTIT）** | 電子工程技術系 學士 *(1993/09 ~ 1995/05)*
+* **亞東科技大學（原亞東工業專科學校）** | 電子工程科 *(1987/09 ~ 1989/06)*
+
+---
+
+## [06] 專業證照與語言能力 // CERTIFICATIONS & LANGUAGES
+
+* **語文檢定：** TOEIC 多益官方證書（總分 640 分，具備英文技術文件閱讀、原廠溝通與商務簡報能力） *(2023/05)*
+* **原廠專業認證：**
+  * LG Information Display — Video Wall Partner Training Program *(2021/03)*
+  * HPE Sales Certified — Hybrid IT, Intelligent Edge, and Services *(2018/04)*
+  * IBM Tivoli Internet Security Systems — Sales Mastery Test v2 *(2014/02)*
+  * Cisco Systems — Sales Expert Enterprise Business Solutions *(2000/08)*
+  * Cisco Systems — Sales Expert Small-to-Medium Business Solutions *(2000/03)*`;
+    const parts = rawMd.split("\n---\n");
+    const heroHtml = marked.parse(parts[0]);
+    const bodyHtml = marked.parse(parts.slice(1).join("\n---\n"));
+    const heroEl = document.getElementById("hero");
+    heroEl.innerHTML = heroHtml;
+    const firstP = heroEl.querySelector("p");
+    if (firstP) firstP.className = "subtitle";
+    document.getElementById("content").innerHTML = bodyHtml;
+  </script>
+</body>
+</html>
